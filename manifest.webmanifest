@@ -1,0 +1,52 @@
+{
+  "id": "./",
+  "name": "超真實計算機",
+  "short_name": "超真實計算機",
+  "description": "把花費換成工時、生活成本與現實反問。很靠北，但數字沒算錯。",
+  "lang": "zh-Hant",
+  "dir": "ltr",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#f3eadc",
+  "theme_color": "#f3eadc",
+  "categories": ["finance", "lifestyle", "utilities"],
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "算一筆消費",
+      "short_name": "算消費",
+      "description": "把商品價格換成工時與收入比例。",
+      "url": "./?scenario=purchase",
+      "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "算日常習慣",
+      "short_name": "算習慣",
+      "description": "看看每天一點點，一年到底有多少。",
+      "url": "./?scenario=habit",
+      "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
