@@ -45,7 +45,7 @@ export function runPwaTests() {
   assert.match(index, /update-toast/);
 
   const worker = readFileSync(resolve(root, "service-worker.js"), "utf8");
-  assert.match(worker, /real-calculator-v0\.5\.0/);
+  assert.match(worker, /real-calculator-v0\.5\.1/);
   assert.match(worker, /SKIP_WAITING/);
   assert.match(worker, /manifest\.webmanifest/);
   assert.match(worker, /js\/app\.js/);

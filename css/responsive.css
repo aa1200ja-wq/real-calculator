@@ -1,3 +1,68 @@
+@media (max-width: 719px) {
+  .scenario-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .scenario-card {
+    grid-template-columns: 42px 1fr;
+    grid-template-areas:
+      "icon arrow"
+      "copy copy";
+    align-content: start;
+    align-items: center;
+    gap: 10px 8px;
+    min-height: 180px;
+    padding: 14px;
+  }
+
+  .scenario-icon {
+    grid-area: icon;
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    font-size: 1.2rem;
+  }
+
+  .scenario-copy {
+    grid-area: copy;
+    min-width: 0;
+  }
+
+  .scenario-copy strong {
+    margin-bottom: 6px;
+    font-size: 0.94rem;
+    line-height: 1.35;
+  }
+
+  .scenario-copy span {
+    display: -webkit-box;
+    overflow: hidden;
+    font-size: 0.78rem;
+    line-height: 1.45;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  .scenario-copy small {
+    margin-top: 8px;
+    font-size: 0.7rem;
+  }
+
+  .scenario-arrow {
+    grid-area: arrow;
+    justify-self: end;
+    font-size: 1.2rem;
+  }
+
+  .scenario-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    grid-template-columns: 42px 1fr auto;
+    grid-template-areas: "icon copy arrow";
+    min-height: 112px;
+  }
+}
+
 @media (min-width: 720px) {
   body {
     padding: 24px;
@@ -37,6 +102,23 @@
   .screen {
     padding-right: 16px;
     padding-left: 16px;
+  }
+
+  .scenario-grid {
+    gap: 10px;
+  }
+
+  .scenario-card {
+    min-height: 170px;
+    padding: 12px;
+  }
+
+  .scenario-copy strong {
+    font-size: 0.88rem;
+  }
+
+  .scenario-copy span {
+    font-size: 0.74rem;
   }
 
   .option-grid {
