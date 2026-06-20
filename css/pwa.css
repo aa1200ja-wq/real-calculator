@@ -1,0 +1,115 @@
+.offline-banner {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  z-index: 100;
+  width: min(100% - 24px, 620px);
+  padding: 10px 14px;
+  border-radius: 0 0 16px 16px;
+  color: var(--cream-50);
+  text-align: center;
+  background: var(--ink-900);
+  box-shadow: var(--shadow-card);
+  font-size: 0.82rem;
+  font-weight: 800;
+  transform: translateX(-50%);
+}
+
+.update-toast {
+  position: fixed;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  left: 16px;
+  z-index: 90;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 14px;
+  width: min(100% - 32px, 520px);
+  margin: 0 auto;
+  padding: 16px;
+  border: 1px solid rgba(89, 73, 65, 0.12);
+  border-radius: 20px;
+  background: var(--white);
+  box-shadow: 0 22px 60px rgba(45, 36, 31, 0.22);
+}
+
+.update-toast div:first-child {
+  display: grid;
+  gap: 3px;
+}
+
+.update-toast span {
+  color: var(--ink-500);
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
+.update-actions {
+  display: grid;
+  gap: 6px;
+}
+
+.update-actions button {
+  padding: 7px 10px;
+  border: 0;
+  border-radius: 10px;
+  font-size: 0.78rem;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.update-actions button:first-child {
+  color: var(--white);
+  background: var(--tomato-600);
+}
+
+.pwa-dialog {
+  width: min(calc(100% - 32px), 420px);
+  padding: 26px;
+  border: 0;
+  border-radius: 28px;
+  color: var(--ink-900);
+  background: var(--cream-50);
+  box-shadow: 0 30px 90px rgba(45, 36, 31, 0.30);
+}
+
+.pwa-dialog::backdrop {
+  background: rgba(45, 36, 31, 0.45);
+  backdrop-filter: blur(4px);
+}
+
+.pwa-dialog h2 {
+  margin-bottom: 8px;
+  font-size: 1.55rem;
+}
+
+.pwa-dialog p {
+  color: var(--ink-700);
+}
+
+.pwa-dialog .primary-button {
+  width: 100%;
+}
+
+.pwa-dialog-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 18px;
+  place-items: center;
+  border-radius: 16px;
+  color: var(--white);
+  background: var(--tomato-600);
+  font-size: 1.7rem;
+  font-weight: 900;
+}
+
+@media (max-width: 460px) {
+  .update-toast {
+    grid-template-columns: 1fr;
+  }
+
+  .update-actions {
+    grid-template-columns: 1fr 1fr;
+  }
+}

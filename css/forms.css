@@ -1,0 +1,80 @@
+.field-control {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.field-list {
+  display: grid;
+  gap: 20px;
+}
+
+.field-block {
+  display: grid;
+  gap: 10px;
+}
+
+.field-block + .field-block {
+  padding-top: 18px;
+  border-top: 1px solid rgba(89, 73, 65, 0.10);
+}
+
+.input-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid rgba(89, 73, 65, 0.18);
+  border-radius: var(--radius-md);
+  background: var(--cream-50);
+}
+
+.input-shell:focus-within {
+  border-color: var(--tomato-600);
+  box-shadow: 0 0 0 3px rgba(201, 79, 61, 0.12);
+}
+
+.input-shell .text-input {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  outline: 0;
+}
+
+.input-suffix {
+  padding: 0 15px 0 8px;
+  color: var(--ink-500);
+  font-size: 0.9rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.field-error {
+  margin: -2px 0 0;
+  color: var(--tomato-600);
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+.field-block--error .input-shell,
+.field-block--error .option-card {
+  border-color: var(--tomato-600);
+}
+
+.question-form {
+  display: grid;
+  gap: 20px;
+}
+
+.form-summary-error {
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 14px;
+  color: var(--tomato-600);
+  background: var(--tomato-100);
+  font-weight: 800;
+}
+
+.option-card {
+  font-family: inherit, "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+}

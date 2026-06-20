@@ -1,0 +1,90 @@
+.app-shell {
+  width: min(100%, 640px);
+  min-height: 100vh;
+  margin: 0 auto;
+  background: rgba(255, 250, 242, 0.82);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--shadow-soft);
+}
+
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: 44px 1fr 44px;
+  align-items: center;
+  gap: 14px;
+  padding: var(--safe-top) 18px 12px;
+  background: rgba(255, 250, 242, 0.90);
+  border-bottom: 1px solid rgba(89, 73, 65, 0.08);
+  backdrop-filter: blur(14px);
+}
+
+.header-progress {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+  text-align: center;
+  color: var(--ink-700);
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.progress-track {
+  display: block;
+  height: 6px;
+  overflow: hidden;
+  background: var(--cream-200);
+  border-radius: 999px;
+}
+
+.progress-fill {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: var(--tomato-500);
+  border-radius: inherit;
+  transition: width 180ms ease;
+}
+
+.screen-host {
+  min-height: 100vh;
+}
+
+.screen {
+  min-height: 100vh;
+  padding: 30px 22px calc(32px + var(--safe-bottom));
+  animation: screen-in 180ms ease both;
+}
+
+.screen--with-header {
+  min-height: calc(100vh - 78px);
+  padding-top: 24px;
+}
+
+.screen-body {
+  display: grid;
+  gap: 22px;
+}
+
+.screen-footer {
+  position: sticky;
+  bottom: 0;
+  display: grid;
+  gap: 12px;
+  margin: 24px -4px 0;
+  padding: 18px 4px var(--safe-bottom);
+  background: linear-gradient(to bottom, rgba(255, 250, 242, 0), var(--cream-50) 30%);
+}
+
+@keyframes screen-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

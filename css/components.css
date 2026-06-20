@@ -1,0 +1,165 @@
+.icon-button {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(239, 225, 207, 0.74);
+  font-size: 1.45rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.primary-button,
+.secondary-button {
+  min-height: 54px;
+  padding: 13px 18px;
+  border-radius: 18px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: transform 120ms ease, opacity 120ms ease;
+}
+
+.primary-button {
+  border: 0;
+  color: var(--white);
+  background: var(--tomato-600);
+  box-shadow: 0 10px 22px rgba(201, 79, 61, 0.24);
+}
+
+.secondary-button {
+  border: 1px solid rgba(89, 73, 65, 0.16);
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.primary-button:active,
+.secondary-button:active,
+.scenario-card:active,
+.option-card:active {
+  transform: scale(0.985);
+}
+
+.primary-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.42;
+  box-shadow: none;
+}
+
+.eyebrow {
+  margin-bottom: 10px;
+  color: var(--tomato-600);
+  font-size: 0.83rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero-title {
+  margin-bottom: 12px;
+  font-size: clamp(2.2rem, 10vw, 4.2rem);
+}
+
+.hero-copy {
+  max-width: 32rem;
+  color: var(--ink-700);
+  font-size: 1.04rem;
+}
+
+.scenario-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.scenario-card {
+  display: grid;
+  grid-template-columns: 48px 1fr auto;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 18px;
+  border: 1px solid rgba(89, 73, 65, 0.10);
+  border-radius: var(--radius-lg);
+  color: inherit;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.76);
+  box-shadow: var(--shadow-card);
+  cursor: pointer;
+}
+
+.scenario-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 16px;
+  background: var(--yellow-100);
+  font-size: 1.35rem;
+}
+
+.scenario-copy strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 1.02rem;
+}
+
+.scenario-copy span {
+  color: var(--ink-700);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.scenario-arrow {
+  color: var(--tomato-600);
+  font-size: 1.3rem;
+  font-weight: 900;
+}
+
+.input-card,
+.result-card,
+.notice-card {
+  padding: 20px;
+  border: 1px solid rgba(89, 73, 65, 0.10);
+  border-radius: var(--radius-xl);
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: var(--shadow-card);
+}
+
+.input-label {
+  display: grid;
+  gap: 9px;
+  color: var(--ink-700);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.text-input {
+  width: 100%;
+  min-height: 54px;
+  padding: 13px 15px;
+  border: 1px solid rgba(89, 73, 65, 0.18);
+  border-radius: var(--radius-md);
+  color: var(--ink-900);
+  background: var(--cream-50);
+  font-size: 1rem;
+}
+
+.option-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.option-card {
+  min-height: 54px;
+  padding: 12px;
+  border: 1px solid rgba(89, 73, 65, 0.14);
+  border-radius: 16px;
+  background: var(--cream-50);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.option-card[aria-pressed="true"] {
+  border-color: var(--tomato-600);
+  color: var(--tomato-600);
+  background: var(--tomato-100);
+}

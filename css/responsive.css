@@ -1,0 +1,56 @@
+@media (min-width: 720px) {
+  body {
+    padding: 24px;
+  }
+
+  .app-shell {
+    min-height: calc(100vh - 48px);
+    overflow: hidden;
+    border: 1px solid rgba(89, 73, 65, 0.10);
+    border-radius: 34px;
+  }
+
+  .screen,
+  .screen-host {
+    min-height: calc(100vh - 48px);
+  }
+
+  .screen--with-header {
+    min-height: calc(100vh - 126px);
+  }
+
+  .screen {
+    padding-right: 34px;
+    padding-left: 34px;
+  }
+
+  .scenario-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .scenario-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 380px) {
+  .screen {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  .option-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}

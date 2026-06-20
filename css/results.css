@@ -1,0 +1,97 @@
+.metric-list {
+  display: grid;
+  gap: 0;
+  margin: 18px 0 0;
+}
+
+.metric-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid rgba(89, 73, 65, 0.10);
+}
+
+.metric-row dt {
+  color: var(--ink-700);
+}
+
+.metric-row dd {
+  margin: 0;
+  font-weight: 900;
+  text-align: right;
+}
+
+.result-card--error {
+  border-color: rgba(201, 79, 61, 0.30);
+  background: var(--tomato-100);
+}
+
+.result-card .eyebrow {
+  margin-bottom: 8px;
+}
+
+.result-card .result-number {
+  overflow-wrap: anywhere;
+}
+
+.result-note {
+  margin: 18px 0 0;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: rgba(201, 79, 61, 0.09);
+  color: var(--ink-900);
+  font-weight: 800;
+  line-height: 1.65;
+}
+
+.result-card--questions .result-number {
+  display: block;
+  font-size: clamp(1.35rem, 5vw, 2rem);
+  line-height: 1.45;
+}
+
+.reality-questions {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.reality-questions p {
+  margin: 0;
+  padding-top: 12px;
+  border-top: 1px solid rgba(89, 73, 65, 0.12);
+  font-weight: 800;
+  line-height: 1.65;
+}
+
+.result-title {
+  max-width: none;
+  margin-bottom: 10px;
+  font-size: clamp(1.5rem, 6.4vw, 2.45rem);
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+}
+
+.result-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.result-card-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 22px;
+}
+
+@media (max-width: 380px) {
+  .result-title {
+    font-size: clamp(1.38rem, 6.1vw, 1.7rem);
+  }
+
+  .result-card-actions {
+    grid-template-columns: 1fr;
+  }
+}
